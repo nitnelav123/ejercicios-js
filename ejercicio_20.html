@@ -1,0 +1,23 @@
+<!--
+Un input de precio y un checkbox "Incluir IVA (21%)". Si está marcado, mostrar el precio con IVA. Si no, mostrar el precio sin
+cambios. Indicar claramente en el resultado si el IVA fue aplicado o no.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedes</title>
+</head>
+<body>
+        <h1>Ejercicio 20</h1>
+        <input id="precio_id" type="number" placeholder="Precio $">
+        <input id="conIva_id" type="checkbox">
+        <label for="conIva_id">Incluir IVA (21%)</label>
+        <button onclick="calcularIVA()">Calcular</button>
+        <p id="resultado_id"></p>
+
+        <script src="js/fn.js"></script>
+</body>
+</html>

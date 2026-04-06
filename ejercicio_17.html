@@ -1,0 +1,28 @@
+<!--
+Dos inputs numéricos y un <select> con cuatro opciones: suma, resta, multiplicación, división. Al hacer click, ejecutar la
+operación seleccionada. Controlar la división por cero.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedes</title>
+</head>
+<body>
+        <h1>Ejercicio 17</h1>
+        <input id="n1_id" type="number">
+        <select id="operacion_id">
+        <option value="suma">+</option>
+        <option value="resta">-</option>
+        <option value="multiplicar">×</option>
+        <option value="division">÷</option>
+        </select>
+        <input id="n2_id" type="number">
+        <button onclick="calculadora()">=</button>
+        <p id="resultado_id"></p>
+
+        <script src="js/fn.js"></script>
+</body>
+</html>

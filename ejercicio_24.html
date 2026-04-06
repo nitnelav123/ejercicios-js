@@ -1,0 +1,22 @@
+<!--
+Dos inputs: precio del producto y monto entregado. Si el monto es menor al precio, indicar cuánto falta. Si es igual: "Monto
+exacto, sin vuelto." Si es mayor, mostrar el vuelto. Todos los montos con 2 decimales.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedes</title>
+</head>
+<body>
+        <h1>Ejercicio 24</h1>
+        <input id="precio_id" type="number" placeholder="Precio del producto">
+        <input id="entregado_id" type="number" placeholder="Monto entregado">
+        <button onclick="calcularVuelto()">Calcular vuelto</button>
+        <p id="resultado_id"></p>
+
+        <script src="js/fn.js"></script>
+</body>
+</html>
